@@ -1,3 +1,1 @@
-Welcome to the esmf-sdk wiki!
-
-Please also check the semantic-aspect-meta-model wiki for SAMM (which is realized by this repository)
+For the wiki of the Eclipse Semantic Modeling Framework please refer to https://github.com/eclipse-esmf/esmf-semantic-aspect-meta-model/wiki 
